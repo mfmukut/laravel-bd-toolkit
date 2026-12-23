@@ -1,0 +1,18 @@
+{
+  "name": "open-tools/laravel-bd-toolkit",
+  "description": "Bangladesh mobile formats, digits, districts and Laravel validation closures.",
+  "type": "library",
+  "license": "MIT",
+  "require": {
+    "php": "^8.2"
+  },
+  "autoload": {
+    "psr-4": {
+      "OpenTools\\BdToolkit\\": "src/"
+    }
+  },
+  "scripts": {
+    "test": "@php tests/run.php",
+    "demo": "@php examples/demo.php"
+  }
+}
