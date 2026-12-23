@@ -2,6 +2,14 @@
 
 Normalize Bangladesh mobile numbers, convert digits and populate district selectors. Works in plain PHP 8.2+ and includes a closure for Laravel forms. No provider registration, database or network access is required.
 
+## Registry installation
+
+After publication, run the following in your application directory.
+
+```sh
+composer require mfmukut/laravel-bd-toolkit
+```
+
 ## Install and try locally
 
 From the package root with Composer 2 installed, run
@@ -18,7 +26,7 @@ To install in a Laravel application with this folder next to it, run these comma
 
 ```sh
 composer config repositories.bdtoolkit path ../laravel-bd-toolkit
-composer require "open-tools/laravel-bd-toolkit:*@dev"
+composer require "mfmukut/laravel-bd-toolkit:*@dev"
 ```
 
 ## Laravel form example

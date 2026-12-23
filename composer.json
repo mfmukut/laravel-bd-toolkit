@@ -1,5 +1,5 @@
 {
-  "name": "open-tools/laravel-bd-toolkit",
+  "name": "mfmukut/laravel-bd-toolkit",
   "description": "Bangladesh mobile formats, digits, districts and Laravel validation closures.",
   "type": "library",
   "license": "MIT",
@@ -14,5 +14,10 @@
   "scripts": {
     "test": "@php tests/run.php",
     "demo": "@php examples/demo.php"
+  },
+  "homepage": "https://github.com/mfmukut/laravel-bd-toolkit",
+  "support": {
+    "source": "https://github.com/mfmukut/laravel-bd-toolkit",
+    "issues": "https://github.com/mfmukut/laravel-bd-toolkit/issues"
   }
 }
